@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "866825783915",
+    "project_id": "flutter-flavor-961fc",
+    "storage_bucket": "flutter-flavor-961fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866825783915:android:8643e9cf1b3fe7c8657f2e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_flavors_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0TiroKGZNAQSQV1dt53gZ-NgSo-SVPy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866825783915:android:d654580c3733a394657f2e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_flavors_demo.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0TiroKGZNAQSQV1dt53gZ-NgSo-SVPy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866825783915:android:8930d4c26b88ca80657f2e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_flavors_demo.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0TiroKGZNAQSQV1dt53gZ-NgSo-SVPy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
